@@ -45,4 +45,8 @@ python -m http.server 8080
 - **Netlify**：新建站点，直接把 `作品集` 文件夹拖进去（无需构建命令）。
 - **Vercel**：Import Git Repository，Framework 选 Other，Output 目录保持当前目录。
 
-目前未替你登录任何托管平台；需要我部署的话，请提供平台或授权。
+## 已部署
+
+- GitHub 仓库：<https://github.com/PremiumQAQ/yangfan-portfolio>
+- 在线地址：<https://premiumqaq.github.io/yangfan-portfolio/>
+- Pages 设置：`main` 分支，根目录发布；更新文件后会自动重新构建。
